@@ -1,0 +1,16 @@
+
+.imePrezime {
+            text-decoration: underline;
+        }
+.zanimanje{
+            color: burlywood;
+        }
+.Slika{
+            border-radius: 20px;
+        }
+.content {
+    text-align: center;}
+    /*ovako centriramo upakovani blok kod iz HTML-a */
+.aquaMenu {
+    background-color: aqua;
+}
